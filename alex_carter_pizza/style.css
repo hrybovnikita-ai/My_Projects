@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.main-header {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+    background-color: white;
+}
+
+
+.img {
+    position: absolute; 
+    right: -50px; 
+    top: -50px;
+    width: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+.nav-button {
+    position: relative;
+    z-index: 2; 
+    display: flex; 
+    gap: 10px;padding: 20px;
+}
+
+.main-div {
+    display: flex;
+    gap: 15px; 
+    padding: 20px; 
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.main-div a {
+    text-decoration: none;
+    padding: 9px;
+}
+
+.btn-alex {
+    background-color: rgb(230, 226, 226);
+    border: black;
+    border-radius: 13px;
+}
+
+
+.btn-outline {
+   background-color: rgb(230, 226, 226);
+   border-radius: 13px;
+}
+
+
+.btn-line {
+    background-color: rgb(230, 226, 226);
+    border-radius: 13px;
+}

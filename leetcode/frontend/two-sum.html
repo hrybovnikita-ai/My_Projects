@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Sum - LeetCode</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .code-editor-container {
+            margin-top: 20px;
+        }
+        .code-area {
+            width: 100%;
+            height: 200px;
+            background-color: #1e1e1e;
+            color: #d4d4d4;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #333;
+            font-size: 14px;
+            resize: vertical;
+        }
+        .submit-btn {
+            margin-top: 15px;
+            padding: 10px 25px;
+            background-color: #2cbb5d;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .submit-btn:hover {
+            background-color: #26a652;
+        }
+        
+        /* Блок результата */
+        .result-box {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: monospace;
+            display: none; /* Скрыт по умолчанию */
+        }
+        .success {
+            background-color: #e6fffa;
+            border: 1px solid #00b8a3;
+            color: #008070;
+        }
+        .error {
+            background-color: #ffe6e6;
+            border: 1px solid #ff4d4d;
+            color: #cc0000;
+        }
+        .result-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">LC</span>
+                LeetCode
+            </a>
+            <nav class="nav-links">
+                <a href="explore.html">Explore</a>
+                <a href="index.html">Problems</a> <a href="contest.html">Contest</a>
+                <a href="discuss.html">Discuss</a>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="search-container">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search" class="search-input">
+            </div>
+            <div class="user-menu">
+                <a href="#" class="premium-btn">Premium</a>
+                <div class="profile-circle">N</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <h1>1. Two Sum</h1>
+
+        <p>
+            Given an array of integers <code>nums</code> and an integer <code>target</code>,
+            return indices of the numbers such that they add up to <code>target</code>.
+        </p>
+
+        <h3>Example:</h3>
+        <pre>
+Input: nums = [2, 7, 11, 15], target = 9
+Output: [0, 1] 
+        </pre>
+
+        <div class="code-editor-container">
+            <h3>Code Solution (JavaScript):</h3>
+            
+            <textarea id="userCode" class="code-area" spellcheck="false">
+function twoSum(nums, target) {
+    // Write your code here
+    for (let i = 0; i < nums.length; i++) {
+        for (let j = i + 1; j < nums.length; j++) {
+            if (nums[i] + nums[j] === target) {
+                return [i, j];
+            }
+        }
+    }
+}
+            </textarea>
+            
+            <button onclick="checkSolution()" class="submit-btn">Submit</button>
+            
+            <div id="result" class="result-box"></div>
+        </div>
+
+    </main>
+
+    <script>
+        function checkSolution() {
+            const userCode = document.getElementById('userCode').value;
+            const resultDiv = document.getElementById('result');
+            
+    
+            resultDiv.style.display = 'none';
+            resultDiv.className = 'result-box'; 
+    
+            try {
+                const createFunction = new Function(userCode + "; return twoSum;");
+                const solution = createFunction();
+    
+             
+                const nums = [2, 7, 11, 15];
+                const target = 9;
+                const expected = JSON.stringify([0, 1]);
+    
+                
+                const answer = solution(nums, target);
+                const userAnswer = JSON.stringify(answer);
+    
+               
+                resultDiv.style.display = 'block'; 
+    
+                if (userAnswer === expected) {
+                    resultDiv.classList.add('success');
+                    resultDiv.innerHTML = `
+                        <div class="result-title">✅ Accepted</div>
+                        <div>Runtime: 56 ms</div>
+                        <div>Your input: [2, 7, 11, 15], 9</div>
+                        <div>Output: ${userAnswer}</div>
+                    `;
+                } else {
+                    resultDiv.classList.add('error');
+                    resultDiv.innerHTML = `
+                        <div class="result-title">❌ Wrong Answer</div>
+                        <div>Input: [2, 7, 11, 15], 9</div>
+                        <div>Expected: ${expected}</div>
+                        <div>Your Output: ${userAnswer}</div>
+                    `;
+                }
+    
+            } catch (err) {
+                resultDiv.style.display = 'block';
+                resultDiv.classList.add('error');
+                resultDiv.innerHTML = `
+                    <div class="result-title">⚠️ Runtime Error</div>
+                    <div>${err.message}</div>
+                    <br>
+                    <small>Make sure you are writing valid JavaScript.</small>
+                `;
+            }
+        }
+    </script>
+</body>
+</html>

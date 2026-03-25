@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.field label {
+   position: absolute;
+   left: 14px;
+   top: -9px; 
+   font-size: 13px; 
+   padding: 0 6px; 
+   pointer-events: none;
+   transition: all 0.2s ease;
+}
+
+
+
+.main-form h1 {
+    text-align: center;
+    color: orange;
+}
+
+
+.main-form .field {
+   padding: 10px;
+   text-align: center;
+   margin: 3px;
+}
+
+.main-form {
+    width: 100%; 
+    max-width: 380px; 
+    margin: 0 auto; 
+    padding: 50px 20px;
+}
+
+.field {
+    position: relative;
+    margin: 20px 0;
+}
+
+.field input {
+    width: 100%; 
+    padding: 14px 16px; 
+    font-size: 16px; 
+    border: 1px solid #ccc; 
+    border-radius: 6px;
+}
+
+.field span {
+    position: absolute; 
+    left: 14px; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    background: white;
+    padding: 0 6px; 
+    color: #777; 
+    pointer-events: none;
+}
+
+
+button {
+    color: white;
+    background-color: orange;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+
+    width: 100%;
+    max-width: 220px;
+    height: 40px;
+    
+    display: block;
+    margin: 30px auto 20px;
+}
+
+
+.main-form p {
+    text-align: right;
+    padding: 3px;
+    display: flex;
+    justify-content: right; 
+    gap: 20px;
+}
+
+.main-form a {
+    color: orange;
+}
+
+
+.main-form p, a {
+    text-decoration: solid;
+}
+
+.main-form a:hover {
+    color: gray;
+}
+
+
+.main-form button:hover {
+    background-color: rgb(227, 167, 53);
+}

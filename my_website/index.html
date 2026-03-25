@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greemind | Buy Your Dream Plants</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#"><i class="fas fa-leaf"></i> GREEMIND</a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#plants">Plants</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Buy your <span class="highlight">dream</span> plants</h1>
+            <div class="stats">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Plant Species</p>
+                </div>
+                <div class="stat">
+                    <h3>100+</h3>
+                    <p>Customers</p>
+                </div>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="What are you looking for?">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beautiful plants">
+        </div>
+    </section>
+
+    <!-- Best Selling Plants -->
+    <section class="section best-selling" id="plants">
+        <h2 class="section-title">Best Selling Plants</h2>
+        <div class="plants-grid">
+            <div class="plant-card">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Natural Plant">
+                <h3>Natural Plants</h3>
+                <p class="price">₱1,400.00</p>
+                <button class="btn btn-plant">Add to Cart</button>
+            </div>
+            <div class="plant-card">
+                <img src="https://images.unsplash.com/photo-1561212024-cb9ad0c2d61e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Artificial Plant">
+                <h3>Artificial Plants</h3>
+                <p class="price">₱900.00</p>
+                <button class="btn btn-plant">Add to Cart</button>
+            </div>
+            <div class="plant-card">
+                <img src="https://images.unsplash.com/photo-1598880940080-ff9a29891b85?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Artificial Plant">
+                <h3>Artificial Plants</h3>
+                <p class="price">₱3,500.00</p>
+                <button class="btn btn-plant">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="about-content">
+            <h2>About us</h2>
+            <p class="about-text">Order now and appreciate the beauty of nature</p>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Large Assortment</h3>
+                    <p>We offer many different types of products with fewer variations in each category.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Fast & Free Shipping</h3>
+                    <p>4-day or less delivery time, free shipping and an expedited delivery option.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Answers to any business related inquiry 24/7 and in real-time.</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1463320898484-cdee8141c787?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Plant care">
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories" id="categories">
+        <h2 class="section-title">Categories</h2>
+        <p class="section-subtitle">Find what you are looking for</p>
+        <div class="categories-tabs">
+            <button class="tab-btn active" data-tab="natural">Natural Plants</button>
+            <button class="tab-btn" data-tab="artificial">Artificial Plants</button>
+            <button class="tab-btn" data-tab="accessories">Plant Accessories</button>
+        </div>
+        <div class="tab-content active" id="natural">
+            <div class="tab-image">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Natural Plants">
+            </div>
+            <div class="tab-text">
+                <h3>Natural Plants</h3>
+                <p>Bring life and freshness to your space with our collection of natural plants. Each plant is carefully selected and nurtured to ensure it thrives in your home or office environment. Our natural plants not only enhance your decor but also improve air quality and create a calming atmosphere.</p>
+                <p>From low-maintenance succulents to exotic tropical plants, we have something for every plant lover and skill level.</p>
+                <a href="#" class="btn btn-primary">Shop Natural Plants</a>
+            </div>
+        </div>
+        <div class="tab-content" id="artificial">
+            <!-- Content for artificial plants -->
+        </div>
+        <div class="tab-content" id="accessories">
+            <!-- Content for accessories -->
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+        <h2 class="section-title">What customers say about GREEMIND?</h2>
+        <div class="testimonials-slider">
+            <div class="testimonial-card">
+                <div class="customer">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Doe">
+                    <div>
+                        <h4>John Doe</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                </div>
+                <p>"Excellent quality plants! They arrived in perfect condition and have been thriving ever since. Highly recommend!"</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="customer">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jane Smith">
+                    <div>
+                        <h4>Jane Smith</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+                <p>"Beautiful artificial plants that look incredibly real. Great customer service too!"</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="customer">
+                    <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Robert Brown">
+                    <div>
+                        <h4>Robert Brown</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                    </div>
+                </div>
+                <p>"Fast shipping and healthy plants. My office looks amazing now with the new greenery!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#"><i class="fas fa-leaf"></i> GREEMIND</a>
+                <p>Bringing nature closer to you since 2020.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <a href="#">About</a>
+                <a href="#">Company</a>
+                <a href="#">Contact</a>
+                <a href="#">Community</a>
+                <a href="#">Getting Started</a>
+                <a href="#">Product</a>
+                <a href="#">Cover</a>
+                <a href="#">Pricing</a>
+                <a href="#">Blog</a>
+                <a href="#">Our Story</a>
+                <a href="#">Resources</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Updated</h4>
+                <p>Subscribe to our newsletter for plant care tips and exclusive offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button class="btn btn-primary">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 GREEMIND. All rights reserved. | <a href="#">Terms of Use</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    font-family: Arial, sans-serif;
+}
+
+.main-main {
+    flex: 1; 
+    padding: 20px;
+    text-align: center;
+    color: #333;
+}
+
+
+
+.main-header {
+    text-align: center;
+    background-color: #4a90e2; /* синий */
+    color: white;
+    padding: 20px 0;
+}
+
+
+
+
+.main-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.main-form input,
+.main-form button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+
+.main-form button:hover {
+    background-color: black; 
+    color: white;
+}
+
+.main-form a {
+    color: white;
+    text-decoration: none;
+    background-color: red;
+    border-radius: 8px;
+    padding: 5px;
+    margin: 3px;
+}
+
+.main-form a:hover {
+    background-color: #4a90e2;
+}
+
+.projects {
+    display: flex;
+    justify-content: space-around;
+}
+
+.projects button {
+    padding: 10px 20px; 
+    border-radius: 8px; 
+    border: none; 
+    transition: 0.3s;
+}
+
+.projects button:hover {
+ background-color: black;
+ color: white;
+}
+
+.main-footer {
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 30px;
+}
+
+.main-form button,
+.main-form a {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-form button:hover,
+.main-form a:hover {
+    background-color: black;
+    color: white;
+}

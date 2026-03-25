@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickShow - Cinema</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo"><span>Q</span>uickShow</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <button class="search-btn">🔍</button>
+            <button class="login-btn" id="openLogin">Login</button>
+        </div>
+    </header>
+
+    <section class="hero" id="hero-section">
+        <div class="hero-content">
+            <h3 class="subtitle" id="movie-subtitle">MARVEL STUDIOS</h3>
+            <h1 class="movie-title" id="movie-title">Guardians<br>of the Galaxy</h1>
+            
+            <div class="movie-info">
+                <span id="movie-genre">Action | Sci-Fi</span>
+                <span id="movie-year">📅 2018</span>
+                <span id="movie-duration">⏱ 2h 8m</span>
+            </div>
+
+            <p class="description" id="movie-desc">
+                In a post-apocalyptic world where cities ride on wheels and consume each other to survive, two people meet in London and try to stop a conspiracy.
+            </p>
+
+            <div class="buttons">
+                <button class="cta-btn play">▶ Watch Now</button>
+                <button class="cta-btn add">+ Add to List</button>
+            </div>
+        </div>
+
+        <div class="movie-slider">
+            <h4>Popular Movies</h4>
+            <div class="movie-list" id="movie-list-container">
+                </div>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-box">
+            <span class="close-btn" id="closeLogin">&times;</span>
+            <h2>Welcome Back</h2>
+            <form>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

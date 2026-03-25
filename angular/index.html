@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AngularJS Example</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular-route.min.js"></script>
+
+</head>
+<body>
+  
+  <div ng-app="myApp" ng-controller="myController">
+    <h1>{{ message }}</h1>
+    <input type="text" ng-model="message">
+  </div>
+
+  <div ng-controller="myController">
+    <p>Count: {{ counter }}</p>
+    <button ng-click="increment()">Big</button>
+  </div>
+
+  <ul>
+    <li ng-repeat="item in items">{{ item }}</li>
+  </ul>
+  
+  <p ng-if="showText">Text is see!</p>
+  <p ng-show="isVisible"> isVisible true</p>
+
+  <a href="#!/">Main</a>
+  <a href="#!/about">About us</a>
+   <div ng-view></div>
+
+
+  <script>
+    var app = angular.module('myApp', []);
+
+    app.controller('myController', function($scope) {
+      $scope.message = "Hello, AngularJS!";
+    });
+
+    app.controller('myController', function($scope) {
+  $scope.counter = 0;
+
+  $scope.increment = function() {
+    $scope.counter++;
+  };
+});
+
+$scope.items = ["Apple", "banana", "Orange"];
+
+
+app.service('fruitService', function() {
+  this.getFruits = function() {
+    return ["Apple", "Banana", "Orange"];
+  };
+});
+
+app.controller('myController', function($scope, fruitService) {
+  $scope.items = fruitService.getFruits();
+});
+
+var app = angular.module('myApp', ['ngRoute']);
+
+app.config(function($routeProvider) {
+  $routeProvider
+    .when("/", {
+      template: "<h2>Main page</h2>"
+    })
+    .when("/about", {
+      template: "<h2>About</h2>"
+    })
+    .otherwise({
+      redirectTo: "/"
+    });
+});
+
+
+  </script>
+
+</body>
+</html>

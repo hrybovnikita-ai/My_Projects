@@ -1,0 +1,168 @@
+#root {
+  /* max-width: 1280px; */
+  margin: 0 auto;
+  /* padding: 2rem; */
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+.h1 {
+  color: rgb(184, 17, 184);
+}
+
+.back {
+  background-color: #61dafbaa;
+}
+
+.login {
+  background-color: red;
+  width: 400px;
+  height: 210px;
+  border-radius: 8px;
+
+  margin:  50px auto 0 auto;
+
+  display: flex; 
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.login button {
+  margin: 8px;
+  cursor: pointer;
+  border: none;
+  background-color: #ff700a; 
+  color: #000000;
+}
+
+.login input {
+  width: 160px;
+  border-radius: 8px;
+  height: 20px;
+  border: none;
+  margin: 4px;
+}
+
+.login button:hover {
+  background-color: #d46413;
+}
+
+.main-main button {
+  margin: 8px;
+  background-color: #000000;
+  color: white;
+  cursor: pointer;
+}
+
+.hero-section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.ocean img, 
+.forest img {
+  width: 400px; 
+  height: auto; 
+  border-radius: 8px;
+}
+
+.h3 {
+  font-weight: bold;
+  color: white;
+}
+
+
+.btn-footer {
+  margin: 18px;
+  background-color: blueviolet;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-footer:hover {
+  background-color: rgb(84, 6, 157);
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-footer {
+  background-color: black;
+  color: white;
+}
+
+.company-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-main {
+  background-color: black;
+}
+
+
+.gold-dragon {
+  width: 300px;
+  height: 250px;
+  border-radius: 8px;
+}
+
+.company-apps {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.company-apps a {
+  padding: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+}

@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(240, 236, 243);
+    text-align: center;
+    padding: 50px;
+}
+
+.main-form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto; 
+    text-align: left;
+}
+
+input {
+    margin-bottom: 10px; 
+    width: 100%;
+    box-sizing: border-box;
+    border: purple;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(112, 88, 145);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(134, 79, 186);
+}
+
+a:hover {
+    color: rgb(134, 79, 186);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(141, 118, 162);
+}

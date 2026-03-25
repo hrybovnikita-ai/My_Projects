@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Recept</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CookBook Online</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add new recept</h2>
+            <form id="recipe-form">
+                <input type="text" id="recipe_title" placeholder="Name Food" required>
+                <input type="text" id="recipe_ingredients" placeholder="Ingredients" required>
+                <input type="url" id="recipe_image" placeholder="Link on Photo (URL)" required>
+                <button type="submit" id="add_btn">Public</button>
+            </form>
+        </section>
+
+        <section class="recipes-section">
+            <h2>All Recepts</h2>
+            <div id="recipe-list" class="recipe-container">
+                </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Built with good developers</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
